@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<!-- Final Project, Intro to Web Design. Built with help from Claude (AI). -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mayumi Jusuf's portfolio: web design projects and résumé.">
+  <title>mayumi jusuf</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">skip to content</a>
+
+  <div class="win explorer">
+    <div class="win-title" aria-hidden="true">
+      <span class="sysbox"></span>
+      <span class="win-name">FILE EXPLORER - MAYUMI</span>
+      <span class="ctrls"><span>&#9660;</span><span>&#9650;</span></span>
+    </div>
+
+    <header class="menubar">
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">HOME</a></li>
+          <li><a href="projects.html">PROJECTS</a></li>
+          <li><a href="resume.html">RÉSUMÉ</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" type="button" aria-pressed="false">MODE: [x] DAY [ ] NIGHT</button>
+    </header>
+
+    <main id="main" class="home-grid">
+
+      <!-- about me "notepad" window -->
+      <section class="win notepad" aria-labelledby="about-title">
+        <div class="win-title" aria-hidden="true">
+          <span class="sysbox"></span>
+          <span class="win-name">NOTEPAD.EXE - about_me.txt</span>
+          <span class="ctrls"><span>&#9660;</span><span>&#9650;</span></span>
+        </div>
+        <p class="fake-menu" aria-hidden="true"><span>FILE</span><span>EDIT</span><span>WINDOW</span><span>HELP</span></p>
+
+        <div class="win-body">
+          <h1 id="about-title">about me</h1>
+
+          <div class="about-top">
+            <pre class="ascii ascii-box" aria-hidden="true">   .----------------------.
+   | .------------------. |
+   | |                  | |
+   | |  hi!  (^_^)/     | |
+   | |  &gt; hello.txt_    | |
+   | |                  | |
+   | '------------------' |
+   '--------.    .--------'
+    ________|____|________
+   / [][][][][][][][][][] \
+  /  [][][][][][][][][][]  \
+  '------------------------'</pre>
+
+            <div>
+              <dl class="profile">
+                <div><dt>NAME:</dt><dd>Mayumi Jusuf</dd></div>
+                <div><dt>AGE:</dt><dd>19</dd></div>
+                <div><dt>FROM:</dt><dd>Jakarta, Indonesia</dd></div>
+                <div><dt>LOCATION:</dt><dd>New York</dd></div>
+                <div><dt>STUDYING:</dt><dd>Language &amp; Mind @ NYU</dd></div>
+                <div><dt>WANTS TO BE:</dt><dd>a UX designer</dd></div>
+              </dl>
+              <p>Hi! I'm Mayumi, a junior at NYU majoring in <a href="https://bulletins.nyu.edu/undergraduate/arts-science/programs/language-mind-ba/">Language &amp; Mind</a> (and minoring in <a href="https://wagner.nyu.edu/education/undergraduate/minors/entrepreneur">Social Entrepreneurship</a> through NYU Wagner and Stern). I'm from Jakarta and transferred here from Santa Monica College in LA.</p>
+              <p>I want to be a UX designer because I think everyone should be able to use and enjoy apps and websites. It kind of bugs me that a lot of apps care more about ads and making money than the people actually using them. I'm also getting into web design (hi, this site!) and I just like learning new things. On the side I translate Japanese media that hasn't been translated yet (like some Prince of Tennis stuff) into English to practice my Japanese.</p>
+            </div>
+          </div>
+
+          <div class="about-bottom">
+            <section aria-labelledby="skills-title">
+              <h2 id="skills-title">SKILLS:</h2>
+              <p class="label">tools&gt;</p>
+              <p class="indent">Figma, Canva, After Effects, VS Code</p>
+              <p class="label">coding&gt;</p>
+              <p class="indent">HTML, CSS, JavaScript, Python, C++</p>
+              <p class="label">&lt;--still learning--&gt;</p>
+              <p class="indent">UX research, prototyping, Blender</p>
+            </section>
+            <section aria-labelledby="edu-title">
+              <h2 id="edu-title">EDUCATION:</h2>
+              <p>BA in <a href="https://bulletins.nyu.edu/undergraduate/arts-science/programs/language-mind-ba/">Language and Mind</a></p>
+              <p class="right">NYU College of Arts &amp; Science · New York</p>
+              <p class="spaced">Minor in <a href="https://wagner.nyu.edu/education/undergraduate/minors/entrepreneur">Social Entrepreneurship</a></p>
+              <p class="right">NYU Wagner &amp; Stern · New York</p>
+              <p class="spaced">AA in Arts and Humanities</p>
+              <p class="right">Santa Monica College · Los Angeles</p>
+              <p class="spaced">Google UX Design Certificate</p>
+              <p class="right">Coursera · in progress</p>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <!-- contact column -->
+      <aside class="side" aria-labelledby="contact-title">
+        <h2 id="contact-title">CONTACT INFO</h2>
+        <p>email:<br><a href="mailto:mayumijusuf@nyu.edu">mayumijusuf@nyu.edu</a></p>
+        <p>linkedin:<br><a href="https://www.linkedin.com/in/mayumijusuf/">/in/mayumijusuf</a></p>
+        <h2>NOW</h2>
+        <p>working on a currency converter app for my Google UX certificate (not done yet!)</p>
+        <h2>FAVORITES</h2>
+        <p>Genshin Impact, Zenless Zone Zero, Hellsing Ultimate, Black Lagoon, Prince of Tennis</p>
+      </aside>
+
+      <!-- recent projects -->
+      <section class="win recent" aria-labelledby="recent-title">
+        <div class="win-title" aria-hidden="true">
+          <span class="sysbox"></span>
+          <span class="win-name">RECENT FILES</span>
+          <span class="ctrls"><span>&#9660;</span><span>&#9650;</span></span>
+        </div>
+        <div class="win-body">
+          <div class="row-heading">
+            <h2 id="recent-title">RECENT PROJECTS:</h2>
+            <a href="projects.html">see all files -&gt;</a>
+          </div>
+          <div class="files">
+            <article class="file">
+              <img src="images/css.jpg" srcset="images/css.jpg 1x, images/css@2x.jpg 2x"
+                   width="640" height="400" alt="Screenshot of my CSS assignment, a vintage-style personal page">
+              <h3>css/</h3>
+              <p>my first website, styled with CSS and old-timey fonts</p>
+              <a href="https://i6.cims.nyu.edu/~mj3503/css/index.html">open -&gt;</a>
+            </article>
+            <article class="file">
+              <img src="images/vector.jpg" srcset="images/vector.jpg 1x, images/vector@2x.jpg 2x"
+                   width="640" height="400" alt="Screenshot of my MJ monogram logo made in SVG">
+              <h3>vector-graphics/</h3>
+              <p>my initials as an SVG logo, the circle halves are links</p>
+              <a href="https://i6.cims.nyu.edu/~mj3503/vector-graphics/index.html">open -&gt;</a>
+            </article>
+            <article class="file">
+              <img src="images/javascript.jpg" srcset="images/javascript.jpg 1x, images/javascript@2x.jpg 2x"
+                   width="640" height="400" alt="Screenshot of my essay site about toxicity in online games, in dark mode">
+              <h3>javascript-behaviour/</h3>
+              <p>my essay site with a facts button, text size buttons and dark mode</p>
+              <a href="https://i6.cims.nyu.edu/~mj3503/javascript-behaviour/index.html">open -&gt;</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <pre class="ascii sky" aria-hidden="true">  .          *        .         .      .      .        .       *
+    .            .   |     .           *       *            .         .
+ *            .      _        .            +         .           .
+            _       |=|                 ___          ___
+       ___ |=|      |=|  ___         _ |o o|      _ |o o|        ___
+  ___ |o o||=|  ___ |=| |o o| _____ |=||o o| ___ |=||o o| _____ |o o|
+ |o o||o o||=| |o o||=| |o o||o o o||=||o o||o o||=||o o||o o o||o o|
+_|___||___||_|_|___||_|_|___||_____||_||___||___||_||___||_____||___|___</pre>
+
+    <footer class="statusbar">
+      <p>C:\mayumi\index.html</p>
+      <p>© 2026 Mayumi Jusuf</p>
+      <p>1 of 3</p>
+    </footer>
+  </div>
+</body>
+</html>

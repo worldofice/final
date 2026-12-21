@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<!-- Final Project, Intro to Web Design. Built with help from Claude (AI). -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mayumi Jusuf's résumé.">
+  <title>résumé | mayumi jusuf</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">skip to content</a>
+
+  <div class="win explorer">
+    <div class="win-title" aria-hidden="true">
+      <span class="sysbox"></span>
+      <span class="win-name">FILE EXPLORER - RÉSUMÉ</span>
+      <span class="ctrls"><span>&#9660;</span><span>&#9650;</span></span>
+    </div>
+
+    <header class="menubar">
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="projects.html">PROJECTS</a></li>
+          <li><a href="resume.html" aria-current="page">RÉSUMÉ</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" type="button" aria-pressed="false">MODE: [x] DAY [ ] NIGHT</button>
+    </header>
+
+    <main id="main">
+      <div class="win notepad">
+        <div class="win-title" aria-hidden="true">
+          <span class="sysbox"></span>
+          <span class="win-name">NOTEPAD.EXE - resume.txt</span>
+          <span class="ctrls"><span>&#9660;</span><span>&#9650;</span></span>
+        </div>
+        <p class="fake-menu" aria-hidden="true"><span>FILE</span><span>EDIT</span><span>WINDOW</span><span>HELP</span></p>
+
+        <div class="win-body resume-grid">
+          <article>
+            <h1>résumé</h1>
+
+            <section aria-labelledby="edu-title">
+              <h2 id="edu-title">EDUCATION:</h2>
+              <div class="entry">
+                <p class="entry-head"><span>NYU College of Arts &amp; Science</span><span>New York, NY</span></p>
+                <p class="indent">BA in <a href="https://bulletins.nyu.edu/undergraduate/arts-science/programs/language-mind-ba/">Language and Mind</a> (junior)</p>
+              </div>
+              <div class="entry">
+                <p class="entry-head"><span>NYU Wagner &amp; Stern</span><span>New York, NY</span></p>
+                <p class="indent">Minor in <a href="https://wagner.nyu.edu/education/undergraduate/minors/entrepreneur">Social Entrepreneurship</a></p>
+              </div>
+              <div class="entry">
+                <p class="entry-head"><span>Santa Monica College</span><span>Los Angeles, CA</span></p>
+                <p class="indent">AA in Arts and Humanities, then transferred to NYU</p>
+              </div>
+              <div class="entry">
+                <p class="entry-head"><span>Google UX Design Certificate</span><span>Coursera</span></p>
+                <p class="indent">in progress</p>
+              </div>
+            </section>
+
+            <section aria-labelledby="proj-title">
+              <h2 id="proj-title">PROJECTS:</h2>
+              <div class="entry">
+                <p class="entry-head"><span>Vouch (class project)</span><span>Fall 2026</span></p>
+                <p class="indent">Group project for Fundamentals of Social Entrepreneurship: an app idea for NYC renters who don't have a guarantor. I worked on our success metrics, operations and launch plan, and presented them in our final pitch.</p>
+                <!-- video requirement: our pitch video, compressed to under 10 MB -->
+                <video controls preload="metadata" width="1280" height="720" poster="images/vouch-poster.jpg">
+                  <source src="media/vouch-pitch.mp4" type="video/mp4">
+                  <a href="media/vouch-pitch.mp4">watch our pitch video</a>
+                </video>
+                <p class="caption">our pitch video for Vouch, made with my team</p>
+              </div>
+              <div class="entry">
+                <p class="entry-head"><span>Currency converter app</span><span>in progress</span></p>
+                <p class="indent">UX project for my Google UX certificate.</p>
+              </div>
+              <div class="entry">
+                <p class="entry-head"><span>Web design projects</span><span>Fall 2026</span></p>
+                <p class="indent">7 projects for Intro to Web Design (HTML, CSS, graphics, layout, responsive design, JavaScript). <a href="projects.html">see them here</a></p>
+              </div>
+              <div class="entry">
+                <p class="entry-head"><span>Japanese to English translation</span><span>for fun</span></p>
+                <p class="indent">I translate Japanese media that hasn't been translated yet (like some Prince of Tennis stuff) into English to practice my Japanese.</p>
+              </div>
+            </section>
+
+            <section aria-labelledby="class-title">
+              <h2 id="class-title">RELEVANT CLASSES:</h2>
+              <p class="label">NYU&gt;</p>
+              <p class="indent">Intro to Web Design and Computer Principles<br>Fundamentals of Social Entrepreneurship<br>Statistics for the Behavioral Sciences</p>
+              <p class="label">Santa Monica College&gt;</p>
+              <p class="indent">Python Programming, Advanced Python Programming<br>C++ Programming, Data Structures with C++</p>
+            </section>
+          </article>
+
+          <aside aria-label="Skills and contact">
+            <img class="pixel-icon" src="images/ice-crown.svg" width="160" height="160"
+                 alt="Pixel art of a crown made of ice">
+
+            <h2>SKILLS:</h2>
+            <p class="label">tools&gt;</p>
+            <p class="indent">Figma, Canva, After Effects, VS Code</p>
+            <p class="label">coding&gt;</p>
+            <p class="indent">HTML, CSS, JavaScript, Python, C++</p>
+            <p class="label">&lt;--still learning--&gt;</p>
+            <p class="indent">UX research, prototyping, Blender</p>
+
+            <h2>LANGUAGES:</h2>
+            <p class="indent">English<br>Indonesian<br>Japanese (intermediate)<br>Chinese (basic)</p>
+
+            <h2>CONTACT:</h2>
+            <p class="indent"><a href="mailto:mayumijusuf@nyu.edu">mayumijusuf@nyu.edu</a><br><a href="https://www.linkedin.com/in/mayumijusuf/">linkedin</a></p>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <pre class="ascii sky" aria-hidden="true">  .          *        .         .      .      .        .       *
+    .            .   |     .           *       *            .         .
+ *            .      _        .            +         .           .
+            _       |=|                 ___          ___
+       ___ |=|      |=|  ___         _ |o o|      _ |o o|        ___
+  ___ |o o||=|  ___ |=| |o o| _____ |=||o o| ___ |=||o o| _____ |o o|
+ |o o||o o||=| |o o||=| |o o||o o o||=||o o||o o||=||o o||o o o||o o|
+_|___||___||_|_|___||_|_|___||_____||_||___||___||_||___||_____||___|___</pre>
+
+    <footer class="statusbar">
+      <p>C:\mayumi\resume.html</p>
+      <p>© 2026 Mayumi Jusuf</p>
+      <p>3 of 3</p>
+    </footer>
+  </div>
+</body>
+</html>
